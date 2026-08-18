@@ -21,8 +21,8 @@ CORE_SOURCES=(
 
 mkdir -p "$BUILD/modulecache" "$BUILD/TestApp.app/Contents/MacOS" "$BUILD/tmp-tests"
 
-echo "== 1/3 类型检查核心源码 =="
-swiftc -typecheck -module-cache-path "$BUILD/modulecache" "${CORE_SOURCES[@]}"
+echo "== 1/3 类型检查核心源码（含 DEBUG 条件编译） =="
+swiftc -typecheck -D DEBUG -module-cache-path "$BUILD/modulecache" "${CORE_SOURCES[@]}"
 echo "通过"
 
 echo "== 2/3 运行核心逻辑测试 =="
@@ -52,14 +52,14 @@ cat > "$BUILD/TestApp.app/Contents/Info.plist" <<'PLIST'
 PLIST
 "$BUILD/TestApp.app/Contents/MacOS/runner"
 
-echo "== 3/3 视图层冒烟类型检查（macOS SDK，设置页用桩） =="
+echo "== 3/3 视图层冒烟类型检查（macOS SDK，设置页用桩；含 DEBUG 条件编译） =="
 cat > "$BUILD/SettingsViewStub.swift" <<'SWIFT'
 import SwiftUI
 struct SettingsView: View {
     var body: some View { Text("stub") }
 }
 SWIFT
-swiftc -typecheck -module-cache-path "$BUILD/modulecache" \
+swiftc -typecheck -D DEBUG -module-cache-path "$BUILD/modulecache" \
   "${CORE_SOURCES[@]}" \
   "$SRC/App/QuitSmokingApp.swift" \
   "$SRC/App/RootTabView.swift" \

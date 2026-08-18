@@ -41,6 +41,8 @@ struct QuitSmokingApp: App {
 
 #if DEBUG
 /// 写入最近 6 天的示例记录（仅当还没有任何记录时）。
+/// 需要 @MainActor：内部调用 AppStore（主 actor 隔离）的同步方法。
+@MainActor
 private func seedDemoData(into store: AppStore) {
     let calendar = Calendar.current
     let today = calendar.startOfDay(for: Date())
