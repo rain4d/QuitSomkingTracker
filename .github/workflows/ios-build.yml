@@ -57,8 +57,27 @@ jobs:
           xcrun simctl io "$UDID" screenshot build/screenshots/3-settings.png
           ls -la build/screenshots
 
+      - name: 导出可侧载 .ipa（真机目标，无签名，供 AltStore/Sideloadly 使用）
+        run: |
+          set -e
+          xcodebuild -project QuitSmokingApp.xcodeproj \
+            -scheme QuitSmokingApp -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/derived-dev CODE_SIGNING_ALLOWED=NO build
+          mkdir -p build/ipa/Payload
+          cp -R build/derived-dev/Build/Products/Release-iphoneos/QuitSmokingApp.app build/ipa/Payload/
+          cd build/ipa
+          zip -qr QuitSmokingTracker.ipa Payload
+          ls -la QuitSmokingTracker.ipa
+
       - uses: actions/upload-artifact@v4
         with:
           name: app-screenshots
           path: build/screenshots/
+          if-no-files-found: ignore
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-ipa
+          path: build/ipa/QuitSmokingTracker.ipa
           if-no-files-found: ignore

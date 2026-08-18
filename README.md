@@ -139,6 +139,19 @@ git push -u origin main
   上传到 App Store Connect → TestFlight 分发测试。
 - **App Store 上架**：同上，另外在 App Store Connect 填写审核信息（截图、隐私声明等）。
 
+## 侧载安装到自己的 iPhone（免费，无需 Xcode）
+
+前提：iPhone 系统 iOS 16+；有一台 macOS 或 Windows 电脑；一个免费 Apple ID。
+
+1. 在 GitHub Actions 的绿色运行里下载 **app-ipa** 产物（`QuitSmokingTracker.ipa`，真机目标、未签名）。
+2. 电脑安装 [AltServer](https://altstore.io)（或 Windows 的 [Sideloadly](https://sideloadly.io)）。
+3. AltStore 方式：
+   - 电脑运行 AltServer → iPhone 用数据线连电脑（并开启 Wi-Fi 同步）→ 在手机上安装 AltStore
+   - 把 `.ipa` 传到手机（隔空投送或文件 App）→ 用 AltStore 打开并安装，输入你的 Apple ID 与密码（仅用于免费签名）
+   - 首次安装后：iPhone「设置 → 通用 → VPN 与设备管理」→ 信任该开发者证书
+4. 免费签名的限制：**7 天过期**（AltStore 会在电脑开着 AltServer 且同一 Wi-Fi 时自动续签；Sideloadly 需 7 天后重装）；免费账号同时最多安装 3 个签名 App。
+5. 需要长期稳定分发（家人朋友、无 7 天限制）时，改用 TestFlight（Apple Developer Program，$99/年）。
+
 ## 数据与隐私
 
 - 数据文件：`Application Support/QuitSmokingTracker/store.json`（应用沙盒内），
