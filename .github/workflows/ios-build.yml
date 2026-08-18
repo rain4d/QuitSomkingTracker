@@ -22,7 +22,7 @@ jobs:
 
       - name: 编译 iOS App（模拟器目标）
         run: |
-          xcodebuild -project QuitSmokingApp/QuitSmokingApp.xcodeproj \
+          xcodebuild -project QuitSmokingApp.xcodeproj \
             -scheme QuitSmokingApp -configuration Debug \
             -destination 'generic/platform=iOS Simulator' \
             -derivedDataPath build/derived CODE_SIGNING_ALLOWED=NO build

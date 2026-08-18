@@ -64,7 +64,7 @@ scripts/
 1. 打开工程：
 
    ```sh
-   open QuitSmokingApp/QuitSmokingApp.xcodeproj
+   open QuitSmokingApp.xcodeproj
    ```
 
 2. 在 Xcode 顶部选择任意 iPhone 模拟器（如 iPhone 15 Pro），按 `Cmd + R` 运行。
