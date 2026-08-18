@@ -1,0 +1,10 @@
+# Build 产物
+build/
+DerivedData/
+
+# Xcode 用户状态
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store

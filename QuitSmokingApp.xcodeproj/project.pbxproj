@@ -1,0 +1,447 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+	E101531508584F1C1F49702C /* App/QuitSmokingApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D546961833C0C3F4C701846 /* App/QuitSmokingApp.swift */; };
+	A6295DE252B3BE3F8F30C1A6 /* App/RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36EE2BFDE92A6A1BAE0063D1 /* App/RootTabView.swift */; };
+	CDD046C1A77A9EAB31C6DCE2 /* Models/DailyCount.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7875A1BAE6694336620D3BDB /* Models/DailyCount.swift */; };
+	995327DB123B5122B0561313 /* Models/Encouragement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C3A90EE46369F8EDD01DED /* Models/Encouragement.swift */; };
+	8B6F248B8222D610FBF2F43C /* Models/GoalSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 700E45552781390E75B55B8C /* Models/GoalSettings.swift */; };
+	D6C414C023C2D96BB9D94D45 /* Models/Statistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A97C05F7F96352E430C597E9 /* Models/Statistics.swift */; };
+	F6E29087A505951848119C38 /* Services/DateHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43EB12093E041B4583DC2530 /* Services/DateHelpers.swift */; };
+	88BA793AE89E2460DD90FE77 /* Services/NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEC2969793700181DECAEC73 /* Services/NotificationManager.swift */; };
+	A50B29CD362969D6CADC40AA /* Services/NotificationPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3BC553FCEAE6B6B900EDACC /* Services/NotificationPlanner.swift */; };
+	8897AE5A451721CCDEC1C6EF /* Stores/AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CAD1D025A6C5D603D4F6F5B /* Stores/AppStore.swift */; };
+	ACAF77BBB9776E9F89D79240 /* Views/Components/EditTodayCountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11F492DE653BCCB52B18D146 /* Views/Components/EditTodayCountView.swift */; };
+	96E6BD9808E5DA593758DA2F /* Views/Components/SummaryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A241630D39BC4978E598735A /* Views/Components/SummaryCard.swift */; };
+	8806E5BDAA7B01035E229185 /* Views/HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5E8C2DEFB74181764831B5F /* Views/HomeView.swift */; };
+	682EC05A395C1ECF286140A1 /* Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 618BCC8A9E7FFC49AD86CEB2 /* Views/SettingsView.swift */; };
+	9A22D7E2C47CF7C2B449909E /* Views/StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DB21E6A2BB48C1AD3B46E36 /* Views/StatsView.swift */; };
+	784D295301194C084E60BA94 /* Resources/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BFE1C5720FEA8301DD690447 /* Resources/Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+	2D546961833C0C3F4C701846 /* QuitSmokingApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuitSmokingApp.swift"; sourceTree = "<group>"; };
+	36EE2BFDE92A6A1BAE0063D1 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootTabView.swift"; sourceTree = "<group>"; };
+	7875A1BAE6694336620D3BDB /* DailyCount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DailyCount.swift"; sourceTree = "<group>"; };
+	48C3A90EE46369F8EDD01DED /* Encouragement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Encouragement.swift"; sourceTree = "<group>"; };
+	700E45552781390E75B55B8C /* GoalSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GoalSettings.swift"; sourceTree = "<group>"; };
+	A97C05F7F96352E430C597E9 /* Statistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Statistics.swift"; sourceTree = "<group>"; };
+	43EB12093E041B4583DC2530 /* DateHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateHelpers.swift"; sourceTree = "<group>"; };
+	BEC2969793700181DECAEC73 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotificationManager.swift"; sourceTree = "<group>"; };
+	A3BC553FCEAE6B6B900EDACC /* NotificationPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotificationPlanner.swift"; sourceTree = "<group>"; };
+	1CAD1D025A6C5D603D4F6F5B /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppStore.swift"; sourceTree = "<group>"; };
+	11F492DE653BCCB52B18D146 /* EditTodayCountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EditTodayCountView.swift"; sourceTree = "<group>"; };
+	A241630D39BC4978E598735A /* SummaryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SummaryCard.swift"; sourceTree = "<group>"; };
+	A5E8C2DEFB74181764831B5F /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeView.swift"; sourceTree = "<group>"; };
+	618BCC8A9E7FFC49AD86CEB2 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+	9DB21E6A2BB48C1AD3B46E36 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StatsView.swift"; sourceTree = "<group>"; };
+	BFE1C5720FEA8301DD690447 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+	33F2B1EE08F50D92C5948A37 /* QuitSmokingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "QuitSmokingApp.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+	9DEFEC399BCCFC52DDA3987C /* Frameworks */ = {
+		isa = PBXFrameworksBuildPhase;
+		buildActionMask = 2147483647;
+		files = (
+		);
+		runOnlyForDeploymentPostprocessing = 0;
+	};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+	FD4B53768B1618CC75DD100A /* App */ = {
+		isa = PBXGroup;
+		children = (
+			2D546961833C0C3F4C701846 /* QuitSmokingApp.swift */,
+			36EE2BFDE92A6A1BAE0063D1 /* RootTabView.swift */,
+		);
+		path = "App";
+		sourceTree = "<group>";
+	};
+	8410F5608A7907BCDA787BE4 /* Models */ = {
+		isa = PBXGroup;
+		children = (
+			7875A1BAE6694336620D3BDB /* DailyCount.swift */,
+			48C3A90EE46369F8EDD01DED /* Encouragement.swift */,
+			700E45552781390E75B55B8C /* GoalSettings.swift */,
+			A97C05F7F96352E430C597E9 /* Statistics.swift */,
+		);
+		path = "Models";
+		sourceTree = "<group>";
+	};
+	7EE2C29B40E79C338C723C7D /* Resources */ = {
+		isa = PBXGroup;
+		children = (
+			BFE1C5720FEA8301DD690447 /* Assets.xcassets */,
+		);
+		path = "Resources";
+		sourceTree = "<group>";
+	};
+	7F2B2D979124D3C0ACC3A831 /* Services */ = {
+		isa = PBXGroup;
+		children = (
+			43EB12093E041B4583DC2530 /* DateHelpers.swift */,
+			BEC2969793700181DECAEC73 /* NotificationManager.swift */,
+			A3BC553FCEAE6B6B900EDACC /* NotificationPlanner.swift */,
+		);
+		path = "Services";
+		sourceTree = "<group>";
+	};
+	5143ECAC45B55C2C7A3521FC /* Stores */ = {
+		isa = PBXGroup;
+		children = (
+			1CAD1D025A6C5D603D4F6F5B /* AppStore.swift */,
+		);
+		path = "Stores";
+		sourceTree = "<group>";
+	};
+	8ED6C0FD8C23B473263C95C6 /* Views */ = {
+		isa = PBXGroup;
+		children = (
+			346C3C3C5C9079D68B76E628 /* Components */,
+			A5E8C2DEFB74181764831B5F /* HomeView.swift */,
+			618BCC8A9E7FFC49AD86CEB2 /* SettingsView.swift */,
+			9DB21E6A2BB48C1AD3B46E36 /* StatsView.swift */,
+		);
+		path = "Views";
+		sourceTree = "<group>";
+	};
+	346C3C3C5C9079D68B76E628 /* Components */ = {
+		isa = PBXGroup;
+		children = (
+			11F492DE653BCCB52B18D146 /* EditTodayCountView.swift */,
+			A241630D39BC4978E598735A /* SummaryCard.swift */,
+		);
+		path = "Components";
+		sourceTree = "<group>";
+	};
+	B3D44E1A8AB1ABE55AA9254E /* QuitSmokingApp */ = {
+		isa = PBXGroup;
+		children = (
+			FD4B53768B1618CC75DD100A /* App */,
+			8410F5608A7907BCDA787BE4 /* Models */,
+			7EE2C29B40E79C338C723C7D /* Resources */,
+			7F2B2D979124D3C0ACC3A831 /* Services */,
+			5143ECAC45B55C2C7A3521FC /* Stores */,
+			8ED6C0FD8C23B473263C95C6 /* Views */,
+		);
+		path = "QuitSmokingApp";
+		sourceTree = "<group>";
+	};
+	7CB4F5C86BC1495BE5275A82 = {
+		isa = PBXGroup;
+		children = (
+			B3D44E1A8AB1ABE55AA9254E /* QuitSmokingApp */,
+			A5DC16AFAAF7D256BDD9FB3C /* Products */,
+		);
+		sourceTree = "<group>";
+	};
+	A5DC16AFAAF7D256BDD9FB3C /* Products */ = {
+		isa = PBXGroup;
+		children = (
+			33F2B1EE08F50D92C5948A37 /* QuitSmokingApp.app */,
+		);
+		name = Products;
+		sourceTree = "<group>";
+	};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+	45145F897B20AF13144FED99 /* QuitSmokingApp */ = {
+		isa = PBXNativeTarget;
+		buildConfigurationList = ACADEB339732EA6CBB569AD9 /* Build configuration list for PBXNativeTarget "QuitSmokingApp" */;
+		buildPhases = (
+			B8B57C8BB8CE55208F0C189F /* Sources */,
+			9DEFEC399BCCFC52DDA3987C /* Frameworks */,
+			CBA34691FAE2BAA9D5B4F71B /* Resources */,
+		);
+		buildRules = (
+		);
+		dependencies = (
+		);
+		name = QuitSmokingApp;
+		productName = QuitSmokingApp;
+		productReference = 33F2B1EE08F50D92C5948A37 /* QuitSmokingApp.app */;
+		productType = "com.apple.product-type.application";
+	};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+	3DC2E293152A47587499C1CA /* Project object */ = {
+		isa = PBXProject;
+		attributes = {
+			BuildIndependentTargetsInParallel = 1;
+			LastSwiftUpdateCheck = 1600;
+			LastUpgradeCheck = 1600;
+			TargetAttributes = {
+				45145F897B20AF13144FED99 = {
+					CreatedOnToolsVersion = 16.0;
+				};
+			};
+		};
+		buildConfigurationList = 6D9E3E2E17A7F0302796F727 /* Build configuration list for PBXProject "QuitSmokingApp" */;
+		compatibilityVersion = "Xcode 14.0";
+		developmentRegion = "zh-Hans";
+		hasScannedForEncodings = 0;
+		knownRegions = (
+			"zh-Hans",
+			"en",
+			"Base",
+		);
+		mainGroup = 7CB4F5C86BC1495BE5275A82;
+		productRefGroup = A5DC16AFAAF7D256BDD9FB3C /* Products */;
+		projectDirPath = "";
+		projectRoot = "";
+		targets = (
+			45145F897B20AF13144FED99 /* QuitSmokingApp */,
+		);
+	};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+	CBA34691FAE2BAA9D5B4F71B /* Resources */ = {
+		isa = PBXResourcesBuildPhase;
+		buildActionMask = 2147483647;
+		files = (
+			784D295301194C084E60BA94 /* Resources/Assets.xcassets in Resources */,
+		);
+		runOnlyForDeploymentPostprocessing = 0;
+	};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+	B8B57C8BB8CE55208F0C189F /* Sources */ = {
+		isa = PBXSourcesBuildPhase;
+		buildActionMask = 2147483647;
+		files = (
+			E101531508584F1C1F49702C /* App/QuitSmokingApp.swift in Sources */,
+			A6295DE252B3BE3F8F30C1A6 /* App/RootTabView.swift in Sources */,
+			CDD046C1A77A9EAB31C6DCE2 /* Models/DailyCount.swift in Sources */,
+			995327DB123B5122B0561313 /* Models/Encouragement.swift in Sources */,
+			8B6F248B8222D610FBF2F43C /* Models/GoalSettings.swift in Sources */,
+			D6C414C023C2D96BB9D94D45 /* Models/Statistics.swift in Sources */,
+			F6E29087A505951848119C38 /* Services/DateHelpers.swift in Sources */,
+			88BA793AE89E2460DD90FE77 /* Services/NotificationManager.swift in Sources */,
+			A50B29CD362969D6CADC40AA /* Services/NotificationPlanner.swift in Sources */,
+			8897AE5A451721CCDEC1C6EF /* Stores/AppStore.swift in Sources */,
+			ACAF77BBB9776E9F89D79240 /* Views/Components/EditTodayCountView.swift in Sources */,
+			96E6BD9808E5DA593758DA2F /* Views/Components/SummaryCard.swift in Sources */,
+			8806E5BDAA7B01035E229185 /* Views/HomeView.swift in Sources */,
+			682EC05A395C1ECF286140A1 /* Views/SettingsView.swift in Sources */,
+			9A22D7E2C47CF7C2B449909E /* Views/StatsView.swift in Sources */,
+		);
+		runOnlyForDeploymentPostprocessing = 0;
+	};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+	E73A23377B21149C07A3F5DD /* Debug */ = {
+		isa = XCBuildConfiguration;
+		buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+			ENABLE_STRICT_OBJC_MSGSEND = YES;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			GCC_C_LANGUAGE_STANDARD = gnu17;
+			GCC_NO_COMMON_BLOCKS = YES;
+			GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+			GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+			GCC_WARN_UNDECLARED_SELECTOR = YES;
+			GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+			GCC_WARN_UNUSED_FUNCTION = YES;
+			GCC_WARN_UNUSED_VARIABLE = YES;
+			IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+			LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+			MTL_FAST_MATH = YES;
+			SDKROOT = iphoneos;
+			SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			CLANG_ANALYZER_NONNULL = YES;
+			CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+			CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+			CLANG_ENABLE_MODULES = YES;
+			CLANG_ENABLE_OBJC_ARC = YES;
+			CLANG_ENABLE_OBJC_WEAK = YES;
+			CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+			CLANG_WARN_BOOL_CONVERSION = YES;
+			CLANG_WARN_COMMA = YES;
+			CLANG_WARN_CONSTANT_CONVERSION = YES;
+			CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+			CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+			CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+			CLANG_WARN_EMPTY_BODY = YES;
+			CLANG_WARN_ENUM_CONVERSION = YES;
+			CLANG_WARN_INFINITE_RECURSION = YES;
+			CLANG_WARN_INT_CONVERSION = YES;
+			CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+			CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+			CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+			CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+			CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+			CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+			CLANG_WARN_STRICT_PROTOTYPES = YES;
+			CLANG_WARN_SUSPICIOUS_MOVE = YES;
+			CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+			CLANG_WARN_UNREACHABLE_CODE = YES;
+			CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+			COPY_PHASE_STRIP = NO;
+			DEBUG_INFORMATION_FORMAT = dwarf;
+			ENABLE_TESTABILITY = YES;
+			GCC_DYNAMIC_NO_PIC = NO;
+			GCC_OPTIMIZATION_LEVEL = 0;
+			GCC_PREPROCESSOR_DEFINITIONS = (
+				"DEBUG=1",
+				"$(inherited)",
+			);
+			MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+			ONLY_ACTIVE_ARCH = YES;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+		};
+		name = Debug;
+	};
+	52D34DAEF94A611A661B84E0 /* Release */ = {
+		isa = XCBuildConfiguration;
+		buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+			ENABLE_STRICT_OBJC_MSGSEND = YES;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			GCC_C_LANGUAGE_STANDARD = gnu17;
+			GCC_NO_COMMON_BLOCKS = YES;
+			GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+			GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+			GCC_WARN_UNDECLARED_SELECTOR = YES;
+			GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+			GCC_WARN_UNUSED_FUNCTION = YES;
+			GCC_WARN_UNUSED_VARIABLE = YES;
+			IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+			LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+			MTL_FAST_MATH = YES;
+			SDKROOT = iphoneos;
+			SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			CLANG_ANALYZER_NONNULL = YES;
+			CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+			CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+			CLANG_ENABLE_MODULES = YES;
+			CLANG_ENABLE_OBJC_ARC = YES;
+			CLANG_ENABLE_OBJC_WEAK = YES;
+			CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+			CLANG_WARN_BOOL_CONVERSION = YES;
+			CLANG_WARN_COMMA = YES;
+			CLANG_WARN_CONSTANT_CONVERSION = YES;
+			CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+			CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+			CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+			CLANG_WARN_EMPTY_BODY = YES;
+			CLANG_WARN_ENUM_CONVERSION = YES;
+			CLANG_WARN_INFINITE_RECURSION = YES;
+			CLANG_WARN_INT_CONVERSION = YES;
+			CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+			CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+			CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+			CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+			CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+			CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+			CLANG_WARN_STRICT_PROTOTYPES = YES;
+			CLANG_WARN_SUSPICIOUS_MOVE = YES;
+			CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+			CLANG_WARN_UNREACHABLE_CODE = YES;
+			CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+			COPY_PHASE_STRIP = NO;
+			DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			ENABLE_NS_ASSERTIONS = NO;
+			MTL_ENABLE_DEBUG_INFO = NO;
+			SWIFT_COMPILATION_MODE = wholemodule;
+			SWIFT_OPTIMIZATION_LEVEL = "-O";
+			VALIDATE_PRODUCT = YES;
+		};
+		name = Release;
+	};
+	BD7D3172379B5B1E12D814CA /* Debug */ = {
+		isa = XCBuildConfiguration;
+		buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			ENABLE_PREVIEWS = YES;
+			GENERATE_INFOPLIST_FILE = YES;
+			INFOPLIST_KEY_CFBundleDisplayName = "戒烟记录";
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+			IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+			LD_RUNPATH_SEARCH_PATHS = (
+				"$(inherited)",
+				"@executable_path/Frameworks",
+			);
+			MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.quitsmoking.tracker;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			SWIFT_EMIT_LOC_STRINGS = YES;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = 1;
+		};
+		name = Debug;
+	};
+	FBB787AE212D0D3C61B2937A /* Release */ = {
+		isa = XCBuildConfiguration;
+		buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			ENABLE_PREVIEWS = YES;
+			GENERATE_INFOPLIST_FILE = YES;
+			INFOPLIST_KEY_CFBundleDisplayName = "戒烟记录";
+			INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+			IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+			LD_RUNPATH_SEARCH_PATHS = (
+				"$(inherited)",
+				"@executable_path/Frameworks",
+			);
+			MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.quitsmoking.tracker;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			SWIFT_EMIT_LOC_STRINGS = YES;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = 1;
+		};
+		name = Release;
+	};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+	6D9E3E2E17A7F0302796F727 /* Build configuration list for PBXProject "QuitSmokingApp" */ = {
+		isa = XCConfigurationList;
+		buildConfigurations = (
+			E73A23377B21149C07A3F5DD /* Debug */,
+			52D34DAEF94A611A661B84E0 /* Release */,
+		);
+		defaultConfigurationIsVisible = 0;
+		defaultConfigurationName = Release;
+	};
+	ACADEB339732EA6CBB569AD9 /* Build configuration list for PBXNativeTarget "QuitSmokingApp" */ = {
+		isa = XCConfigurationList;
+		buildConfigurations = (
+			BD7D3172379B5B1E12D814CA /* Debug */,
+			FBB787AE212D0D3C61B2937A /* Release */,
+		);
+		defaultConfigurationIsVisible = 0;
+		defaultConfigurationName = Release;
+	};
+/* End XCConfigurationList section */
+};
+rootObject = 3DC2E293152A47587499C1CA /* Project object */;
+}

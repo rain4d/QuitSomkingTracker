@@ -1,0 +1,63 @@
+name: iOS 构建与验证
+
+# 在没有本地 Xcode 的情况下，借助 GitHub 免费的 macOS runner：
+# 1) 跑核心逻辑测试（无需 Xcode）
+# 2) 用 Xcode 编译 iOS App（模拟器目标，校验全部 SwiftUI 视图）
+# 3) 启动模拟器安装运行，截图首页/统计/设置三个页面并作为产物上传
+# 推送任意分支即可触发；也可以在 Actions 页手动运行（workflow_dispatch）。
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-and-screenshot:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 核心逻辑测试（本机 Swift 工具链，无需 Xcode）
+        run: bash scripts/verify_core.sh
+
+      - name: 编译 iOS App（模拟器目标）
+        run: |
+          xcodebuild -project QuitSmokingApp/QuitSmokingApp.xcodeproj \
+            -target QuitSmokingApp -sdk iphonesimulator -configuration Debug \
+            -derivedDataPath build/derived CODE_SIGNING_ALLOWED=NO build
+
+      - name: 启动模拟器并安装 App
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in d for x in d[k] if 'iPhone' in x['name']][0])")
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" build/derived/Build/Products/Debug-iphonesimulator/QuitSmokingApp.app
+
+      - name: 截图三个页面（含演示数据，跳过权限弹窗）
+        run: |
+          set -e
+          APP=com.quitsmoking.tracker
+          mkdir -p build/screenshots
+          # 首页
+          xcrun simctl terminate "$UDID" "$APP" 2>/dev/null || true
+          xcrun simctl launch "$UDID" "$APP" -skipPermissionPrompt -seedDemoData
+          sleep 4
+          xcrun simctl io "$UDID" screenshot build/screenshots/1-home.png
+          # 统计页
+          xcrun simctl terminate "$UDID" "$APP" 2>/dev/null || true
+          xcrun simctl launch "$UDID" "$APP" -skipPermissionPrompt -tabStats
+          sleep 4
+          xcrun simctl io "$UDID" screenshot build/screenshots/2-stats.png
+          # 设置页
+          xcrun simctl terminate "$UDID" "$APP" 2>/dev/null || true
+          xcrun simctl launch "$UDID" "$APP" -skipPermissionPrompt -tabSettings
+          sleep 4
+          xcrun simctl io "$UDID" screenshot build/screenshots/3-settings.png
+          ls -la build/screenshots
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-screenshots
+          path: build/screenshots/
+          if-no-files-found: ignore
